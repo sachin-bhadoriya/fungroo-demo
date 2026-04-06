@@ -1,0 +1,615 @@
+:root {
+
+    --primary: #1E2A44;
+    --secondary: #4CAF93;
+    --orange: #FF8A3D;
+
+    --bg-light: #F4F7FB;
+    --text-dark: #1E2A44;
+    --text-light: #6B7280;
+
+    --card-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+
+    --primary-font: "montserrat", "sans-serif";
+    --secondary-font: "Inter", "sans-serif";
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: var(--bg-light);
+    scroll-behavior: smooth;
+}
+
+
+.whatsapp-icon {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    z-index: 999;
+}
+
+.whatsapp-icon i {
+    background-color: transparent;
+    font-size: 2.5rem;
+    color: green;
+    font-weight: 700;
+}
+
+/* _____________________________ Navbar Styles Start ____________________________________ */
+
+nav {
+    font-family: var(--primary-font);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+nav header {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+nav #icon-menu {
+    display: none;
+    box-sizing: border-box;
+    border: 0.3px solid var(--text-light);
+    padding: 10px;
+}
+
+
+
+nav .list-item-container ul {
+    background-color: var(--bg-light);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+    font-size: 0.9rem;
+    z-index: 999;
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav ul .nav-list-link {
+    text-decoration: none;
+    color: black;
+}
+
+nav ul .nav-list-link:hover {
+    text-decoration: underline;
+}
+
+nav ul button {
+    outline: none;
+    border: 0.3px solid transparent;
+    border-radius: 30px;
+    padding: 10px 20px;
+    font-size: 0.9rem;
+}
+
+nav ul .company-btn {
+    background-color: var(--orange);
+    color: white;
+}
+
+nav ul .earn-btn {
+    background-color: var(--text-light);
+    color: white;
+}
+
+@media screen and (max-width: 767px) {
+    nav .list-item-container {
+        position: relative;
+    }
+
+    nav .list-item-container #icon-menu {
+        display: block;
+    }
+
+    nav .list-item-container .nav-hide {
+        display: none;
+    }
+
+    nav ul {
+        position: absolute;
+        box-sizing: border-box;
+        top: 45px;
+        right: 0;
+
+        flex-direction: column;
+        gap: 10px !important;
+        width: 250px;
+        margin: auto;
+        border-radius: 10px;
+        padding: 20px 30px;
+
+        box-shadow: inset 0px 0px 20px #0000004d;
+    }
+
+    nav ul li {
+        border: 0.3px solid transparent;
+        border-radius: 10px;
+        padding: 7px 20px;
+    }
+
+    nav ul li:hover {
+        border: 0.3px solid grey;
+        border-radius: 10px;
+        padding: 7px 20px;
+    }
+}
+
+/* _____________________________ Navbar Styles End ____________________________________ */
+/* _____________________________ Hero Section Styles Start ____________________________________ */
+
+.teen-hero-section-container {
+    font-family: var(--secondary-font);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 20px;
+    padding: 0 10px;
+    width: 100%;
+    height: 100%;
+}
+
+.teen-hero-section-container img {
+    mix-blend-mode: multiply;
+    width: 50%;
+    height: 100%;
+    max-width: 500px;
+}
+
+.teen-hero-section-container h1 {
+    font-size: clamp(35px, 3.9vw, 70px);
+    font-weight: 750;
+    margin-bottom: 20px;
+}
+
+.teen-hero-section-container p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.teen-hero-section-container .download-btn-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.teen-hero-section-container .download-btn-container span {
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.teen-hero-section-container .download-btn-container img {
+    width: 120px;
+}
+
+
+@media screen and (max-width: 767px) {
+    .teen-hero-section-container {
+        flex-direction: column;
+        padding: 0 20px;
+    }
+
+
+    .teen-hero-section-container img {
+        width: 95%;
+        /* margin-top: 20px; */
+    }
+
+    .teen-hero-section-container .hero-content {
+        margin-top: 50px;
+    }
+}
+
+/* _____________________________ Hero Section Styles End ____________________________________ */
+/* _____________________________ teen-stats-container Section Styles Start ____________________________________ */
+
+.teen-stats-container {
+    background-image: url(/image/stats-bg.svg);
+    font-family: var(--secondary-font);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 100%;
+    background-size: cover;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    width: 85%;
+    max-width: 1200px;
+    min-height: 120px;
+    margin: 120px auto;
+    border-radius: 20px;
+    justify-content: space-evenly;
+}
+
+.teen-stats-container .stats-sub-container {
+    background-color: transparent;
+
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+}
+
+.teen-stats-container .stats-sub-container .icon {
+    background-color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.teen-stats-container .stats-sub-container .icon i {
+    font-size: 20px;
+}
+
+.teen-stats-container .stats-sub-container .data .head {
+    font-size: 22px;
+    font-weight: 800;
+    color: white;
+}
+
+.teen-stats-container .stats-sub-container .data .desc {
+    font-size: 14px;
+    color: white;
+}
+
+
+.teen-stats-container .stats-sub-container .icon i,
+.teen-stats-container .stats-sub-container .data,
+.teen-stats-container .stats-sub-container p {
+    background-color: transparent;
+}
+
+@media screen and (max-width:769px) {
+    .teen-stats-container {
+        grid-template-columns: auto auto;
+        gap: 50px;
+        padding: 50px 0;
+    }
+
+}
+
+@media screen and (max-width:425px) {
+    .teen-stats-container {
+        grid-template-columns: auto;
+    }
+
+}
+
+
+
+/* _____________________________ teen stats section Styles End ____________________________________ */
+/* _____________________________ why work Section Styles Start ____________________________________ */
+.why-work-container {
+    background-color: white;
+    padding: 50px 27px;
+}
+
+.why-work-container h2 {
+    background-color: white;
+    font-family: var(--secondary-font);
+    font-size: 2.3rem;
+    font-weight: 750;
+    margin-bottom: 10px;
+    line-height: 1;
+    text-align: center;
+}
+
+.why-work-container .desc {
+    background-color: white;
+    font-family: var(--secondary-font);
+    font-size: 13px;
+    line-height: 1.3;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.work-card-container {
+    background-color: white;
+    font-family: var(--secondary-font);
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    justify-content: space-evenly;
+    row-gap: 15px;
+    column-gap: 15px;
+    padding: 20px 15px;
+}
+
+.work-card-container .cards {
+    width: 100%;
+    min-width: 165px;
+    max-width: 300px;
+    height: 180px;
+    border: 0.3px solid rgba(0, 0, 0, 0.3);
+    background-color: white;
+    box-shadow: inset 0px 0px 20px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.work-card-container .cards:hover {
+    background-color: var(--secondary);
+    font-size: 3rem;
+    color: white;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+.why-work-container .work-card-container .cards {
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.why-work-container .work-card-container .cards .icon {
+    background-color: transparent;
+}
+
+.why-work-container .work-card-container .cards .icon i {
+    background-color: transparent;
+    font-size: 2.5rem;
+    /* color: var(--secondary); */
+}
+
+.why-work-container .work-card-container .cards h4 {
+    background-color: transparent;
+    font-size: 20px;
+}
+
+.why-work-container .work-card-container .cards p {
+    background-color: transparent;
+    font-size: clamp(13.5px, 1.5vw, 17px);
+}
+
+
+
+
+@media screen and (max-width: 768px) {
+
+    .work-card-container {
+        grid-template-columns: auto auto;
+    }
+}
+
+@media screen and (max-width: 426px) {
+
+    .work-card-container {
+        grid-template-columns: auto;
+    }
+}
+
+
+
+
+/* _____________________________ why work secion Styles End ____________________________________ */
+/* _____________________________ testimonial seciton Styles Start ____________________________________ */
+
+.main-container-testimoinals {
+    margin: auto;
+    padding: 50px 0;
+}
+
+.main-container-testimoinals #carousel-container {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    overflow-x: hidden;
+    padding: 50px 0 0 0;
+}
+
+.main-container-testimoinals .header-content-testimonial {
+    font-family: var(--primary-font);
+    text-align: center;
+    padding: 0 35px;
+}
+
+.main-container-testimoinals .header-content-testimonial h3 {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-bottom: 5px;
+}
+
+.main-container-testimoinals .header-content-testimonial p {
+    text-align: center;
+}
+
+.main-container-testimoinals #carousel-container .carousel-card {
+    min-width: 300px;
+    padding: 10px;
+}
+
+.main-container-testimoinals #carousel-container .carousel-card .card {
+    position: relative;
+    padding: 10px 10px 30px 10px;
+    border: 0.3px solid var(--secondary);
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(128, 128, 128, 0.459);
+    font-family: var(--primary-font);
+}
+
+.main-container-testimoinals #carousel-container .carousel-card .card .image-container {
+    width: 70px;
+    height: 70px;
+    overflow: hidden;
+    border-radius: 50px;
+    margin-bottom: 10px;
+    transition: all 0.3s ease-in-out;
+    border: 0.5px solid var(--secondary);
+}
+
+.main-container-testimoinals #carousel-container .carousel-card .card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s ease-in-out;
+}
+
+.main-container-testimoinals #carousel-container .carousel-card .card img:hover {
+    scale: 1.1;
+}
+
+.main-container-testimoinals #carousel-container .carousel-card .card h5 {
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+}
+
+.main-container-testimoinals #carousel-container .carousel-card .card p {
+    font-size: 0.85rem;
+    color: var(--text-light);
+}
+
+.main-container-testimoinals #carousel-container .carousel-card .card p span {
+    position: absolute;
+    color: var(--secondary);
+    font-size: 0.8rem;
+    font-weight: 700;
+    bottom: 5px;
+    right: 10px;
+}
+
+.main-container-testimoinals .btn-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-container-testimoinals .btn-container .btns {
+    margin: 10px 12px;
+    padding: 5px 8px;
+    cursor: pointer;
+}
+
+.main-container-testimoinals .btn-container #left-btn {
+    transform: rotate(180deg);
+    margin-top: -10px;
+}
+
+@media screen and (max-width: 769px) {
+    .main-container-testimoinals #carousel-container {
+        max-width: 600px;
+    }
+}
+
+@media screen and (max-width: 627px) {
+    .main-container-testimoinals #carousel-container {
+        max-width: 300px;
+    }
+}
+
+/* _____________________________ testimonial seciton Styles end ____________________________________ */
+/* _____________________________ footer secion Styles start ____________________________________ */
+.footer-container {
+    font-family: var(--primary-font);
+    padding: 50px 50px 10px 50px;
+    background-color: var(--primary);
+    color: white;
+}
+
+.main-logo-and-links-container {
+    background-color: var(--primary);
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.main-logo-and-links-container .social-links h2 {
+    background-color: var(--primary);
+    font-size: 2rem;
+}
+
+.main-logo-and-links-container .social-links {
+    background-color: var(--primary);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.main-logo-and-links-container .social-links-footer {
+    background-color: var(--primary);
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    font-size: 12px;
+}
+
+.main-logo-and-links-container .social-links i {
+    background-color: var(--primary);
+    color: white;
+    padding: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.main-logo-and-links-container .social-links i:hover {
+    color: gray;
+    margin-top: -3px;
+}
+
+.main-logo-and-links-container ul {
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: var(--primary);
+    gap: 20px;
+    align-items: center;
+    font-size: 16px;
+}
+
+.main-logo-and-links-container ul li {
+    list-style: none;
+    background-color: var(--primary);
+    transition: all 0.2s ease-in-out;
+}
+
+.main-logo-and-links-container ul li:hover {
+    margin-top: -3px;
+}
+
+.main-logo-and-links-container ul li a {
+    color: white;
+    text-decoration: none;
+    background-color: var(--primary);
+}
+
+.footer-container p {
+    background-color: var(--primary);
+    color: whitesmoke;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+
+@media screen and (max-width:695px) {
+
+    .main-logo-and-links-container {
+        justify-content: center;
+    }
+}

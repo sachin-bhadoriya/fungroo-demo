@@ -1,0 +1,507 @@
+:root {
+
+    --primary: #1E2A44;
+    --secondary: #4CAF93;
+    --orange: #FF8A3D;
+
+    --bg-light: #F4F7FB;
+    --text-dark: #1E2A44;
+    --text-light: #6B7280;
+
+    --card-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+
+    --primary-font: "montserrat", "sans-serif";
+    --secondary-font: "Open sans", "sans-serif";
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: var(--bg-light);
+    scroll-behavior: smooth;
+}
+
+/* _____________________________ Navbar Styles Start ____________________________________ */
+
+.navbar-container {
+    font-family: var(--secondary-font);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+#icon-menu {
+    border: 0.3px solid var(--primary);
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navbar-container .nav-title {
+    font-size: 2rem;
+}
+
+
+.nav-menu-icon {
+    position: relative;
+}
+
+.nav-menu-icon i {
+    cursor: pointer;
+}
+
+.nav-hide {
+    display: none;
+}
+
+.navbar-container #nav-list {
+    background-color: var(--bg-light);
+    position: absolute;
+    top: 40px;
+    right: 0;
+    padding: 20px 25px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow:
+        inset 8px 8px 20px #0000001b,
+        8px 8px 7px #0000001b;
+    z-index: 9999;
+}
+
+.navbar-container li {
+    list-style: none;
+    font-size: 14px;
+    padding-left: 10px;
+    margin-bottom: 10px;
+}
+
+.navbar-container li a:hover {
+    text-decoration: underline;
+}
+
+.navbar-container li a {
+    text-decoration: none;
+    color: var(--text-dark);
+}
+
+.navbar-container #nav-list .nav-button-link {
+    text-decoration: none;
+    color: white;
+}
+
+.navbar-container #nav-list button {
+    padding: 6px 20px;
+    border-radius: 7px;
+    outline: none;
+    border: 0.3px solid transparent;
+    color: white;
+    background-color: var(--primary);
+    cursor: pointer;
+}
+
+.navbar-container #nav-list button:active {
+    scale: 0.97;
+    background-color: #1e1e2fe3;
+}
+
+
+/* _____________________________ Navbar Styles End ____________________________________ */
+/* _____________________________ Hero Section Styles Start ____________________________________ */
+
+.hero-section-container {
+    font-family: var(--primary-font);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 550px;
+    padding: 0 30px 20px 30px;
+    box-sizing: border-box;
+    background-color: var(--bg-light);
+}
+
+.hero-section-image {
+    width: clamp(300px, 60%, 520px);
+    margin: auto;
+    mix-blend-mode: multiply;
+}
+
+.hero-section-content {
+    width: 50%;
+    padding: 0 4px 10px 25px;
+}
+
+.hero-section-content h1 {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--text-dark);
+    margin: 20px 0;
+}
+
+.hero-section-content h3 {
+    margin: 20px 0;
+    font-size: 18px;
+    color: var(--text-light);
+    max-width: 450px;
+}
+
+.hero-btn-container {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.hero-btn-container button {
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    /* transition: all 0.3s; */
+}
+
+
+.hero-btn-container button:active {
+    scale: 0.95;
+}
+
+.btn-primary {
+    background: var(--secondary);
+    border: none;
+    color: white;
+}
+
+.btn-secondary {
+    background: white;
+    border: 1px solid var(--text-dark);
+}
+
+@media screen and (max-width: 900px) {
+    .hero-section-image {
+        width: clamp(300px, 50%, 600px);
+    }
+
+}
+
+
+@media screen and (max-width: 650px) {
+    .hero-section-container {
+        flex-direction: column;
+    }
+
+    .hero-section-image {
+        width: clamp(300px, 40%, 600px);
+    }
+
+    .hero-section-content {
+        width: 100%;
+        text-align: center;
+        padding: 0 10px 10px 10px;
+    }
+
+    .hero-section-container {
+        padding: 0;
+    }
+
+    .hero-btn-container {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero-section-content h1 {
+        max-width: 100%;
+        font-size: clamp(50px, 100%, 60px);
+    }
+
+    .hero-section-content h3 {
+        max-width: 100%;
+        font-size: 16px;
+    }
+
+    .hero-btn-container button {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
+
+/* _____________________________ Hero Section Styles End ____________________________________ */
+/* _____________________________ How Work Section Styles Start ____________________________________ */
+
+.How-section-container .main-heading {
+    font-family: var(--secondary-font);
+    font-size: 38px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 30px;
+    line-height: 1.2;
+}
+
+.How-section-container .cards-main-container {
+    font-family: var(--secondary-font);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+
+.How-section-container .cards-main-container .card-container {
+    width: 90%;
+    max-width: 320px;
+    height: 250px;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    box-shadow:
+        inset 8px 8px 20px #0000001b,
+        8px 8px 7px #0000001b;
+}
+
+.How-section-container .cards-main-container .card-container img {
+    background-color: transparent;
+    width: 60%;
+}
+
+.How-section-container .cards-main-container .card-container h2 {
+    background-color: transparent;
+    font-size: 25px;
+    font-size: 25px;
+    margin-bottom: 5px;
+    margin-top: -10px;
+    font-weight: 700;
+}
+
+.How-section-container .cards-main-container .card-container p {
+    background-color: transparent;
+    font-size: 14px;
+    text-align: center;
+    color: var(--text-light);
+}
+
+/* _____________________________ How Work Section Styles End ____________________________________ */
+/* _____________________________ Benefits Section Styles Start ____________________________________ */
+
+.benefits-section-container .main-heading {
+    font-family: var(--secondary-font);
+    font-size: 38px;
+    font-weight: 700;
+    text-align: center;
+    padding-top: 30px;
+    line-height: 1.2;
+    background-color: white;
+}
+
+.benefits-section-container .cards-main-container {
+    font-family: var(--secondary-font);
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    padding-top: 20px;
+    padding-bottom: 50px;
+}
+
+.benefits-section-container .cards-main-container .card-container {
+    width: 90%;
+    max-width: 360px;
+    height: 120px;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* padding: 15px; */
+    box-shadow:
+        inset 8px 8px 20px #0000001b,
+        8px 8px 7px #0000001b;
+}
+
+.benefits-section-container .cards-main-container .card-container .heading-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: transparent;
+}
+
+.benefits-section-container .cards-main-container .card-container .heading-container img {
+    width: 10%;
+    background-color: transparent;
+}
+
+.benefits-section-container .cards-main-container .card-container .heading-container h2 {
+    background-color: transparent;
+}
+
+.benefits-section-container .cards-main-container .card-container p {
+    background-color: transparent;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.1;
+    padding: 5px 10px;
+    color: var(--text-light);
+}
+
+/* _____________________________ Benefits Section Styles End ____________________________________ */
+/* _____________________________ download-app Section Styles Start ____________________________________ */
+
+.download-app-container {
+    font-family: var(--primary-font);
+    width: 100%;
+    min-height: 300px;
+    padding: 50px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #2e519d;
+}
+
+.download-app-container h2 {
+    color: white;
+    background-color: transparent;
+    font-size: 40px;
+    text-align: center;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+.download-app-container h4 {
+    color: white;
+    background-color: transparent;
+    font-size: 22px;
+    text-align: center;
+    font-weight: 500;
+    margin: 8px 0;
+}
+
+.download-app-container button {
+    padding: 10px 25px;
+    outline: none;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    color: white;
+    background: linear-gradient(110deg, var(--orange), var(--secondary));
+    margin: 8px 0;
+    cursor: pointer;
+    transition: border-radius 0.3s;
+}
+
+.download-app-container button:hover {
+    border-radius: 50px;
+}
+
+.download-app-container button:active {
+    scale: 0.95;
+}
+
+/* _____________________________ download-app Section Styles End ____________________________________ */
+/* _____________________________ Footer Section Styles Start ____________________________________ */
+
+.footer-container {
+    font-family: var(--primary-font);
+    padding: 50px 50px 10px 50px;
+    background-color: var(--primary);
+    color: white;
+}
+
+.main-logo-and-links-container {
+    background-color: var(--primary);
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.main-logo-and-links-container .social-links h2 {
+    background-color: var(--primary);
+    font-size: 2rem;
+}
+
+.main-logo-and-links-container .social-links {
+    background-color: var(--primary);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.main-logo-and-links-container .social-links-footer {
+    background-color: var(--primary);
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    font-size: 12px;
+}
+
+.main-logo-and-links-container .social-links i {
+    background-color: var(--primary);
+    color: white;
+    padding: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.main-logo-and-links-container .social-links i:hover {
+    color: gray;
+    margin-top: -3px;
+}
+
+.main-logo-and-links-container ul {
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: var(--primary);
+    gap: 20px;
+    align-items: center;
+    font-size: 16px;
+}
+
+.main-logo-and-links-container ul li {
+    list-style: none;
+    background-color: var(--primary);
+    transition: all 0.2s ease-in-out;
+}
+
+.main-logo-and-links-container ul li:hover {
+    margin-top: -3px;
+}
+
+.main-logo-and-links-container ul li a {
+    color: white;
+    text-decoration: none;
+    background-color: var(--primary);
+}
+
+.footer-container p {
+    background-color: var(--primary);
+    color: whitesmoke;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+
+@media screen and (max-width:695px) {
+
+    .main-logo-and-links-container {
+        justify-content: center;
+    }
+}
